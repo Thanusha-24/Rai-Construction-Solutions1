@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rai Construction Solutions - Contact Us</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="sty.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+    font-size: 16px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    padding: 10px 40px;
+    border-bottom: 1px solid #eee;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .logo img {
+    height: 40px;
+  }
+  .logo-text {
+    font-weight: bold;
+    font-size: 18px;
+    color: #ff5457;
+  }
+  nav {
+  margin-left: auto;
+  display: flex;
+  gap: 24px;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: #ff5c5c;
+  border-bottom-color: #ff5c5c;
+}
+
+nav a.contact {
+  color: #ff5c5c;
+  border-bottom-color: #ff5c5c;
+}
+
+  .btn-quote {
+    margin-left: 24px;
+    background-color: #ff5c5c;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  main {
+    background-color: #202936;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+  }
+  main h1 {
+    font-size: 48px;
+    margin-bottom: 12px;
+    font-weight: 700;
+  }
+  main h1 span {
+    color: #ff5c5c;
+  }
+  main p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #bfc5cc;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+    /* Navbar */
+    
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #ff5457;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    /* About Section */
+    .about {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 50px;
+      max-width: 1200px;
+      margin: auto;
+      gap: 40px;
+      flex-direction: row;   /* side by side by default */
+    }
+
+    .about-image {
+      flex: 1;
+    }
+
+    .about-image img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .about-text h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #ff5457;
+    }
+
+    .about-text p {
+      font-size: 18px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* Service Cards */
+    .services {
+      padding: 60px 50px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .services h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #c0392b;
+    }
+    .services-container {
+  background:#ff5457;
+  padding: 60px 50px;
+  border-radius: 12px;
+  max-width: 1200px;
+  margin: auto;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.services-container h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #fff;
+}
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .card {
+      background: #fff;
+      padding:30px 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease,box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .card i{
+        font-size: 40px;
+        color: hsl(359,100%,68%);
+        margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: #222;
+    }
+
+    .card p {
+      color: #555;
+      font-size: 14px;
+      line-height: 1.5;
+    }* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.founder-message {
+  max-width: 900px;
+  margin: 4rem auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.founder-message h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+  color: #222;
+}
+
+.founder-message p {
+  margin-bottom: 1.2rem;
+  font-size: 1rem;
+  color: #444;
+}
+
+.founder-message strong {
+  color: #ff5457; /* Highlighted text color */
+}
+
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+      .about-image {
+        order: -1;
+      }
+      .card-container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (min-width: 769px) and (max-width: 1024px) {
+      .card-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .map-container iframe {
+      width: 100%;
+      height: 250px;
+      border: 0;
+      display: block;
+      border-radius: 12px;
+    }
+    
+    footer {
+      
+      padding: 40px 80px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+
+    footer h3 {
+      color: #ff5457;
+      margin-bottom: 15px;
+    }
+
+    footer p, footer a, footer li {
+    
+      text-decoration: none;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer a:hover {
+      color: #ff5457;
+    }
+
+    .newsletter input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .newsletter button {
+      width: 100%;
+      padding: 10px;
+      background: #ff5457;
+      border: none;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .bottom-bar {
+    
+      text-align: center;
+      padding: 15px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    .bottom-bar a {
+      margin: 0 10px;
+     
+      text-decoration: none;
+    }
+
+    .bottom-bar a:hover {
+      color: #ff5457;
+    }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="panduuu.png" alt="Logo" />
+      <div class="logo-text">Rai Construction Solutions</div>
+    </div>
+    <nav>
+      <a href="thanu.html">Home</a>
+      <a href="#">About Us</a>
+      <a href="services.html">Our Services</a>
+      <a href="project.html">Our Projects</a>
+      <a href="blog.html">Blog</a>
+      <a href="contactus.html">Contact Us</a>
+    </nav>
+    <button class="btn-quote">Get Quote</button>
+  </header>
+
+<main>
+  <h1>ABOUT <span>US</span></h1>
+  </main>
+<!-- About Section -->
+<section class="about">
+    <div class="about-image">
+      <img src="3 (1).webp" alt="About Us">
+    </div>
+    <div class="about-text">
+        <p>welcome to <span class="highlight">Rai Construction Solutions</span>-Your trusted partner in construction excellence.</p>
+        <h1 style="color: black;font-weight: 600 ;font-size: 40px;">Bringing Your Vision to Life with Precision,Innovation & Expertise</h1>
+         <br>
+        <p>
+          At Rai Construction Solutions,we specialize in comprehensive construction consultancy with a commitment to precision,quality,and innovation.From conceptualization too execution,we ensure seamless project delivery with expert insights and cutting-edge solutions.
+        </p>
+      </div>
+  </section>
+
+ <!-- Services Section -->
+<section class="services">
+    <div class="services-container">
+      <h2>What We Do</h2>
+      <p style="color: white;">We offer a wide range of specialized construction servicestailored to meet every project requirement.</p>
+      <br><div class="card-container">
+  
+        <!-- Card 1 -->
+        <div class="card">
+          <i class="fa-solid fa-cube"></i>
+          <h3>3D Modeling Services</h3>
+          <p>Transforming concepts into detailed 3D models for accurate project visualization.</p>
+        </div>
+  
+        <!-- Card 2 -->
+        <div class="card">
+          <i class="fa-solid fa-file-lines"></i>
+          <h3>Construction Drawings</h3>
+          <p>Delivering precise construction blueprints for seamless execution.</p>
+        </div>
+  
+        <!-- Card 3 -->
+        <div class="card">
+          <i class="fa-solid fa-calculator"></i>
+          <h3>Quantity Take-Off</h3>
+          <p>Providing accurate material and cost estimations to optimize budgets.</p>
+        </div>
+  
+        <!-- Card 4 -->
+        <div class="card">
+          <i class="fa-solid fa-camera"></i>
+          <h3>3D Renders & Walkthroughs</h3>
+          <p>Providing immersive visuals & virtual walkthroughs for projects.</p>
+        </div>
+  
+        <!-- Card 5 -->
+        <div class="card">
+          <i class="fas fa-paint-roller"></i>
+          <h3>Interior Designing</h3>
+          <p>Crafting functional & aesthetically pleasing interior spaces.</p>
+        </div>
+  
+        <!-- Card 6 -->
+        <div class="card">
+          <i class="fa-solid fa-crop"></i>
+          <h3>Scan to BIM</h3>
+          <p>Converting point cloud data into intelligent BIM models for renovations.</p>
+        </div>
+  
+      </div>
+    </div>
+   <br>
+   <div style="text-align: center;">
+     <a href="services.html" style="
+       background-color: #ff5457;
+       color: white;
+       text-decoration: none;
+       border-radius: 6px;
+       padding: 6px 10px;
+       font-weight: 600;
+       font-size: 0.9rem;
+       cursor: pointer;
+       display: inline-block;
+     ">
+      Explore Our Services
+     </a>
+   </div>
+  </section>
+
+  <h1 style="color: black;font-weight: 600 ;font-size: 40px;text-align: center;">Why Choose Us ?</h1><br>
+ <p style="text-align: center;">At<b> Rai Construction Solutions,</b> we combine <b>cutting-edge technology</b> with a <b>client-centric approach </b>to deliver excellence in every project. Whether you're an architect, contractor, or property owner, we are committed to supporting you from concept to completion. With a focus on quality, innovation, and efficiency, we ensure your construction journey is seamless and successful.</p>
+<p style="text-align: center;">Let’s build smarter, design better, and create exceptional spaces together!
+</p>
+  <section class="section">
+    <!-- Left Image -->
+    <img src="4.jpg" alt="Building">
+
+    <!-- Right Features -->
+    <div class="features">
+      <div class="feature">
+        <i class="fas fa-lightbulb"></i>
+        <h3>Innovative Solutions</h3>
+        <p>We integrate the latest technology to bring your vision to life.</p>
+      </div>
+      <div class="feature">
+        <i class="fas fa-clock"></i>
+        <h3>On-Time Delivery</h3>
+        <p>We value your time and complete projects within deadlines.</p>
+      </div>
+      <div class="feature">
+        <i class="fas fa-hard-hat"></i>
+        <h3>Quality Construction</h3>
+        <p>We use premium materials to ensure durability and excellence.</p>
+      </div>
+      <div class="feature">
+        <i class="fas fa-user"></i>
+        <h3>Client-Centric Approach</h3>
+        <p>Your satisfaction is our priority. We work closely with you.</p>
+      </div>
+      
+       
+      
+    </div>
+  </section>
+  <section class="founder-message" style="background-color:lightgray">
+    <h2>Message from the Founder</h2>
+    <p>
+      At <strong>Rai Construction Solutions</strong>, our journey has been fueled by a passion for transforming construction projects into seamless, innovative, and high-quality experiences. From the very beginning, we envisioned a company that not only delivers exceptional construction consultancy but also embraces cutting-edge technology to help our clients succeed at every stage of their projects.
+    </p>
+    <p>
+      As a team, we provide a comprehensive suite of services including 3D modeling, construction drawings, quantity take-offs, Scan to BIM, interior designing, 3D renders, and walkthroughs—all under one roof. Our goal is simple: to be your trusted partner, offering intelligent solutions that ensure your projects are executed with precision, efficiency, and creativity.
+    </p>
+    <p>
+        We understand that every project is unique, and we take pride in crafting tailored solutions that meet your specific needs. Our commitment to innovation, attention to detail, and dedication to customer satisfaction drive us to go beyond traditional construction methods, creating spaces that inspire and exceed expectations.
+    </p>
+    <p>
+        Thank you for choosing Rai Construction Solutions. Together, let's build your vision into reality.
+    </p>
+    <h4 style="text-align: center;">Sincerely,</h4>
+    <h4 style="text-align: center;color: #ff5457;">Mrinal Rai</h4>
+    <h4 style="text-align: center;color: #ff5457;">Founder, Rai Construction Solutions</h4>
+    
+  </section>
+
+
+  <div style="background-color: #3a3a3a; padding: 40px 10px; text-align: center; font-family: Arial, sans-serif; width: 100vw; box-sizing: border-box;">
+    <h2 style="color: white; font-weight: 900; font-size: 2.5rem; margin-bottom: 20px;">
+      Ready to Build Your Vision?
+    </h2>
+    <p style="color: #b0b8c1; font-weight: 400; font-size: 1.2rem; margin-bottom: 40px; max-width: none; margin-left: 0; margin-right: 0;">
+     contact us today and let's discuss how we can bring your construction projects to life with precision and innovation</p>
+     <button style="background-color: #ff5457; color: white; border: none; border-radius: 10px; padding: 15px 30px; font-weight: 700; font-size: 1.1rem; cursor: pointer; margin-right: 20px; display: inline-flex; align-items: center;">
+      <span style="margin-right: 10px; font-size: 1.3rem;"></span><a href="contactus.html" style="text-decoration: none;color:white">Get in Touch</a>
+    </button>
+    <footer>
+      <!-- About -->
+      <div>
+        <div class="logo">
+          <img src="panduuu.png" alt="Logo" />
+          <div class="logo-text">Rai Construction Solutions</div>
+        </div>
+        
+        <p>Your trusted partner in comprehensive construction consultancy, bringing precision, innovation, and expertise to every project.</p>
+        <p>Jodhpur, Rajasthan, India</p>
+        <p>📞 +91 8003431008</p>
+        <p>✉️ info@raiconstruction.com</p>
+        <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+        
+      <div style="text-align: center; margin-top: 20px;">
+        <a href="https://facebook.com" target="_blank" style="margin: 0 10px; color: #3b5998;">
+          <i class="fab fa-facebook-f fa-2x"></i>
+        </a>
+        <a href="https://twitter.com" target="_blank" style="margin: 0 10px; color: #1da1f2;">
+          <i class="fab fa-twitter fa-2x"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" style="margin: 0 10px; color: #0077b5;">
+          <i class="fab fa-linkedin-in fa-2x"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank" style="margin: 0 10px; color: #e1306c;">
+          <i class="fab fa-instagram fa-2x"></i>
+        </a>
+      </div>
+      </div>
+  
+      <!-- Quick Links -->
+      <div style=>
+        <h3>Quick Links</h3>
+        <ul >
+          <p><a href="#" style="color: black;">Home</a></p>
+          <p><a href="#"style="color: black;">About Us</a></p>
+          <p><a href="#"style="color: black;">Our Services</a></p>
+          <p><a href="#"style="color: black;">Our Projects</a></p>
+          <p><a href="#"style="color: black;">Blog</a></p>
+          <p><a href="#"style="color: black;">Contact</a></p>
+        </ul>
+      </div>
+  
+      <!-- Newsletter -->
+      <div>
+        <h3>Stay Connected</h3>
+      <p>Follow us for the latest updates and construction insights.</p>
+      <div style="text-align: center; margin-top: 20px;">
+        <a href="https://facebook.com" target="_blank" style="margin: 0 10px; color: #3b5998;">
+          <i class="fab fa-facebook-f fa-2x"></i>
+        </a>
+        <a href="https://twitter.com" target="_blank" style="margin: 0 10px; color: #1da1f2;">
+          <i class="fab fa-twitter fa-2x"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" style="margin: 0 10px; color: #0077b5;">
+          <i class="fab fa-linkedin-in fa-2x"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank" style="margin: 0 10px; color: #e1306c;">
+          <i class="fab fa-instagram fa-2x"></i>
+        </a>
+      </div>
+        <div class="newsletter">
+          <p>Newsletter Signup</p>
+          <input type="email" placeholder="Enter your email">
+          <button>Subscribe</button>
+        </div>
+      </div>
+    </footer>
+  
+ 
+
+  <!-- Bottom -->
+  <div class="bottom-bar">
+    © 2025 Rai Construction Solutions. All rights reserved.
+    <br>
+    <a href="#">Privacy Policy</a> | 
+    <a href="#">Terms of Service</a> | 
+    <a href="#">Sitemap</a>
+  </div>
+</body>
+</html>

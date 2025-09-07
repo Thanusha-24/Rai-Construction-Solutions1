@@ -1,0 +1,683 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rai Construction Solutions - Services</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+ 
+  <style>
+    body {
+      font-size: 16px;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  padding: 10px 40px;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo img {
+  height: 40px;
+}
+
+.logo-text {
+  font-weight: bold;
+  font-size: 18px;
+  color: #ff5c5c;
+}
+
+nav {
+  margin-left: auto;
+  display: flex;
+  gap: 24px;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+}
+
+nav a.contact,
+nav a.contact:hover {
+  color: #ff5c5c;
+  border-bottom-color: #ff5c5c;
+}
+
+.btn-quote {
+  margin-left: 24px;
+  background-color: #ff5c5c;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+main {
+  background-color: #202936;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+main h1 {
+  font-size: 48px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+main h1 span {
+  color: #ff5c5c;
+}
+
+main p {
+  font-size: 18px;
+  font-weight: 500;
+  color: #bfc5cc;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.card {
+  display: flex;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 0 auto;
+  min-height: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+/* Optional: zoom image on hover */
+.card-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #f9f9f9; /* optional for visual clarity */
+}
+
+.card-image img {
+  max-height: 220px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-image img {
+  transform: scale(1.08);
+}
+
+
+.card-image,
+.card-text {
+  flex: 1;
+}
+
+
+
+.card-text {
+  padding: 30px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #444;
+}
+
+.card-text h2 {
+  color: #ff5457;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.card-text p {
+  line-height: 1.6;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.card-text strong {
+  font-weight: bold;
+}
+
+.card-text h4 {
+  margin-top: 25px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+/* First card: image left, text right */
+.card-left {
+  flex-direction: row;
+}
+
+/* Second card: image right, text left */
+.card-right {
+  flex-direction: row-reverse;
+}
+
+/* Responsive - stack vertically on small screens */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .card-right {
+    flex-direction: column;
+  }
+
+  .card-image {
+    height: 220px;
+  }
+}
+/* Add space between multiple card elements */
+.card + .card {
+  margin-top: 80px;
+}
+.meta-info {
+      display: flex;
+      gap: 20px;
+      margin: 15px 0;
+      flex-wrap: wrap;
+    }
+
+    .meta-info span {
+      display: flex;
+      align-items: center;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .meta-info span i {
+      margin-right: 6px;
+      color: #ff5457;
+    }
+
+footer {
+
+  padding: 40px 80px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+footer h3 {
+  color: #ff5457;
+  margin-bottom: 15px;
+}
+
+footer p,
+footer a,
+footer li {
+  color: black;
+  text-decoration: none;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer a:hover {
+  color: #ff5457;
+}
+
+.newsletter input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 4px;
+}
+
+.newsletter button {
+  width: 100%;
+  padding: 10px;
+  background: #ff5457;
+  border: none;
+ 
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.bottom-bar {
+ 
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.bottom-bar a {
+  margin: 0 10px;
+  color: #aaa;
+  text-decoration: none;
+}
+
+.bottom-bar a:hover {
+  color: #ff5457;
+}
+</style>
+</head>
+<body>
+  <header>
+  <div class="logo">
+    <img src="panduuu.png" alt="Logo" />
+    <div class="logo-text">Rai Construction Solutions</div>
+  </div>
+  <nav>
+    <nav>
+      <a href="thanu.html">Home</a>
+      <a href="abt.html">About Us</a>
+      <a href="services.html">Our Services</a>
+      <a href="#">Our Projects</a>
+      <a href="blog.html">Blog</a>
+      <a href="contactus.html">Contact Us</a>
+    </nav>
+  </nav>
+  <button class="btn-quote">Get Quote</button>
+</header>
+
+<main>
+  <h1>Our<span> Projects</span></h1>
+  </main>
+
+  <!-- Services Section -->
+  <!-- Card 1: -->
+  <div class="card card-left">
+    <div class="card-image">
+      <img src="Moonstone Villa.jpg" alt="Moonstone" />
+    </div>
+    <div class="card-text">
+      <h2>Moonstone Villa</h2>
+      <div class="meta-info">
+        <span><i class="fas fa-location-dot"></i>Dubai</span>
+        <span><i class="fas fa-calendar-alt"></i>2024</span>
+        <span><i class="fas fa-user"></i>Private Client</span>
+      </div>
+        <p>
+          Moonstone Villa is a stunning modern architectural masterpiece that blends contemporary aesthetics with natural textures. The villa features a bold geometric facade, clean lines, and a harmonious balance of materials, including textured stone cladding, smooth concrete finishes, and sleek black metal accents.
+        </p>
+        <br>
+        
+        <p><strong>Key Design Features:</strong></h5>
+        <p><strong>Grand Entrance & Symmetry:</strong> The striking entryway, framed by two solid vertical masses, creates an elegant and inviting presence.</p>
+        <p><strong>Expansive Windows & Natural Light:</strong> Large glass windows and strategically placed openings ensure ample natural light and a connection to the outdoors.</p>
+        <p><strong>Ambient Outdoor Lighting:</strong> Warm accent lighting highlights architectural details, enhancing the villa’s elegance during the evening.</p>
+        <p><strong>Lush Landscaping:</strong> Surrounded by manicured greenery and soft exterior lighting, the villa offers a serene and luxurious living environment.</p>
+        
+        <p><strong>Concept and Inspiration:</strong></h5>
+        <p>
+          Inspired by modern minimalism and natural elements, Moonstone Villa reflects a balance of simplicity, elegance, and sophistication. The design prioritizes functionality, aesthetics, and a seamless indoor-outdoor experience, making it an ideal retreat for contemporary living.
+        </p>
+        <a href="contactus.html" 
+          style="
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff5457;
+            color: #fff;
+            text-decoration: none;
+            font-size: 15px;text-align: center;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: background-color 0.3s ease;
+          "
+          onmouseover="this.style.backgroundColor='#96281b'" 
+          onmouseout="this.style.backgroundColor='#c0392b'"
+       >
+        Start Similar Project
+       </a>
+    </div>
+  </div>
+
+  <!-- Card 2: -->
+  <div class="card card-right">
+    <div class="card-image">
+      <img src="Tranquil Crest.jpg" alt="Tranquil crest" />
+    </div>
+    <div class="card-text">
+      <h2> Tranquil Crest</h2>
+      <div class="meta-info">
+        <span><i class="fas fa-location-dot"></i>Saudi Arabia</span>
+        <span><i class="fas fa-calendar-alt"></i>2022</span>
+        <span><i class="fas fa-user"></i>Private Client</span>
+      </div>
+      <p>
+        Tranquil Crest is a distinctive architectural marvel that blends modern sophistication with classical charm. The façade features a harmonious mix of textures, colours, and materials, creating a visually stunning and dynamic composition. With its unique blend of arched windows, ornamental patterns, and sleek contemporary elements, Tranquil Crest is a symbol of refined elegance and timeless beauty.
+</p><br>
+<p><strong>Key Design Features:</strong></h5>
+        <p><strong>Elegant Facade Composition:</strong> A combination of textured stone, glass, metal, and intricately patterned panels creates a rich visual contrast.</p>
+         <p> <strong> Balconies & Large Windows:</strong>These features maximize natural light, offering picturesque views and enhancing the indoor-outdoor connection.</p>
+         <p><strong>Layered Material Palette:</strong> The thoughtful mix of warm earthy tones, deep greens, and modern grey hues creates a balanced and inviting exterior.</p>
+         <p><strong>Ambient Exterior Lighting:</strong> Strategically placed lighting highlights architectural elements, adding depth and warmth to the structure.</p>
+
+         <p><strong>Concept and Inspiration:</strong></h5>
+         <p> Tranquil Crest is designed to be a serene, sophisticated retreat that offers a perfect blend of heritage-inspired design and contemporary functionality. Inspired by European townhouses with modern aesthetics, it provides a timeless, elegant living experience while ensuring all modern comforts.</p> 
+      </p><br>
+      <a href="contactus.html" 
+          style="
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff5457;
+            color: #fff;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;text-align: center;
+            border-radius: 30px;
+            transition: background-color 0.3s ease;
+          "
+          onmouseover="this.style.backgroundColor='#96281b'" 
+          onmouseout="this.style.backgroundColor='#c0392b'"
+       >
+        Start Similar Project
+       </a>
+    </div>
+  </div>
+
+   <!-- card 3: -->
+  
+   <div class="card card-left">
+    <div class="card-image">
+      <img src="Lilyfield House.jpg" alt="Lilyfield House" />
+    </div>
+    <div class="card-text">
+      <h2>Lilyfield House</h2>
+      <div class="meta-info">
+        <span><i class="fas fa-location-dot"></i>USA</span>
+        <span><i class="fas fa-calendar-alt"></i>2024</span>
+        <span><i class="fas fa-user"></i>Private Client</span>
+      </div>
+        <p>
+          Lilyfield House is a modern townhouse complex that embodies simplicity, functionality, and elegance. Designed with a clean geometric facade, the structure seamlessly integrates natural elements like wood, glass, and greenery, offering a fresh and inviting aesthetic. The design focuses on open spaces, large windows, and natural light, creating a warm and harmonious living environment.
+</p><br>
+<p><strong>Key Design Features:</strong></h5>
+          <p><strong>Symmetrical and Balanced Architecture:</strong>The structure showcases a linear, well-balanced design, emphasizing uniformity and elegance.</p>
+            <p><strong>Large Windows & Glass Balconies:</strong> Expansive floor-to-ceiling windows and glass doors maximize natural light and offer scenic outdoor views.</p>
+            <p><strong>Natural Wooden Accents:</strong> Textured wooden paneling and slatted blinds add warmth and contrast against the sleek, neutral façade.</p>
+           <p><strong>Integrated Greenery:</strong> Subtle yet elegant greenery accents along balconies and lower facades enhance the connection to nature.</p>
+           <P><strong>Minimalist Exterior with Functional Spaces:</strong> The understated yet sophisticated exterior reflects a commitment to modern, practical living while maintaining aesthetic appeal.</p>
+            
+            <p><strong>Concept and Inspiration:</strong></h5>
+           <p> Lilyfield House is inspired by nature and modern simplicity, creating a serene, stylish, and comfortable living experience. Designed for contemporary urban dwellers, the house offers a perfect balance of privacy, functionality, and openness, making it an ideal home for families and individuals who appreciate clean design and sustainable living. </p><br>
+           <a href="contactus.html" 
+           style="
+             display: inline-block;
+             padding: 10px 20px;
+             background-color: #ff5457;
+             color: #fff;
+             text-decoration: none;
+             font-size: 15px;text-align: center;
+             font-weight: 600;
+             border-radius: 30px;
+             transition: background-color 0.3s ease;
+           "
+           onmouseover="this.style.backgroundColor='#96281b'" 
+           onmouseout="this.style.backgroundColor='#c0392b'"
+        >
+         Start Similar Project
+        </a>
+          </div>
+  </div>
+
+  <!-- Card 4: -->
+  <div class="card card-right">
+    <div class="card-image">
+      <img src="The Oakridge Enclave.jpg" alt="Oakridge Enclave" />
+    </div>
+    <div class="card-text">
+      <h2>Oakridge Enclave</h2>
+      <div class="meta-info">
+        <span><i class="fas fa-location-dot"></i>Dublin</span>
+        <span><i class="fas fa-calendar-alt"></i>2023</span>
+        <span><i class="fas fa-user"></i>Private Client</span>
+      </div>
+        <p>
+          The Oakridge Enclave is a contemporary residential complex that redefines modern living by combining simplicity, functionality, and elegance. Featuring a clean geometric design, the structure harmoniously blends natural materials such as brick, glass, and wood, creating a warm and inviting aesthetic. With a focus on open layouts, expansive windows, and ample natural light, The Oakridge Enclave offers a serene and stylish living environment.
+
+</p><br>
+<p><strong>Key Design Features:</strong></h5>
+          <P><strong>Symmetrical and Balanced Architecture:</strong> The design emphasizes a cohesive and uniform structure, showcasing sleek, linear elements.</P>
+            <P><strong>Floor-to-Ceiling Windows:</strong> Generous glass panels and balconies allow for maximum natural light and seamless indoor-outdoor connectivity.</P>
+            <P><strong>Brick and Wooden Accents:</strong> Warm brick façades paired with natural wood details create a dynamic contrast against the modern structure.</P>
+            <P><strong>Integrated Green Spaces:</strong> Thoughtfully designed greenery, including planters and landscaped terraces, enhances the connection to nature.</P>
+            <P><strong>Minimalist Yet Functional Design:</strong> The façade and interior spaces reflect a commitment to practicality while maintaining an understated elegance.</P>
+            
+            <p><strong>Concept and Inspiration:</strong></h5>
+           <p> The Oakridge Enclave draws inspiration from the synergy between urban living and natural elements, offering a tranquil yet vibrant lifestyle. Designed with sustainability in mind, it caters to modern families and individuals who value privacy, comfort, and a connection to nature. This project stands as an exemplar of clean design, energy efficiency, and timeless sophistication. </p><br>
+           <a href="contactus.html" 
+           style="
+             display: inline-block;
+             padding: 10px 20px;
+             background-color: #ff5457;
+             color: #fff;
+             text-decoration: none;
+             font-size: 15px;
+             font-weight: 600;text-align: center;
+             border-radius: 30px;
+             transition: background-color 0.3s ease;
+           "
+           onmouseover="this.style.backgroundColor='#96281b'" 
+           onmouseout="this.style.backgroundColor='#c0392b'"
+        >
+         Start Similar Project
+        </a>
+    </div>
+  </div>
+
+   <!-- card 5:-->
+  
+   <div class="card card-left">
+    <div class="card-image">
+      <img src="Verdant Vista.jpg" alt="Verdant Vista" />
+    </div>
+    <div class="card-text">
+      <h2>Verdant Vista</h2>
+      <div class="meta-info">
+        <span><i class="fas fa-location-dot"></i>India</span>
+        <span><i class="fas fa-calendar-alt"></i>2024</span>
+        <span><i class="fas fa-user"></i>Private Client</span>
+      </div>
+        <p>
+          Verdant Vista is a sophisticated urban building designed to offer functionality and aesthetic appeal in a harmonious architectural style. With its symmetrical structure and clean lines, the project embodies modern simplicity and balance. The façade integrates neutral tones, textured finishes, and large windows to create an inviting and professional look.
+
+</p><br>
+<p><strong>Key Design Features:</strong></h5>
+          <P><strong>
+          Symmetrical and Balanced Design:</strong> The building’s linear façade emphasizes uniformity and architectural precision, creating a striking yet understated presence.</P>
+          <P><strong>Expansive Windows:</strong> Large, evenly spaced windows flood the interiors with natural light while offering a clear view of the surrounding greenery.</P>
+          <P><strong>Contrasting Materials:</strong> A thoughtful combination of textured brick, smooth plaster, and subtle wood-like accents adds depth and visual interest.</P>
+          <P><strong>Functional Layout:</strong> The design prioritizes practicality, with a spacious ground-level entryway and a well-structured multi-level arrangement for flexible use.</P>
+          <p><strong>Enhanced Connection to Nature:</strong> Verdant surroundings and soft landscaping complement the minimalist design, fostering a calm and welcoming environment.</P>
+          
+          
+            <p><strong>Concept and Inspiration:</strong></h5>
+           <p> Verdant Vista is inspired by the fusion of urban sophistication and natural tranquillity. It’s designed to serve as a versatile space for work, living, or mixed-use purposes. The project is ideal for those seeking a modern yet serene environment, making it a standout choice for urban professionals and institutions.
+          </p><br>
+          <a href="contactus.html" 
+          style="
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff5457;
+            color: #fff;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;text-align: center;
+            border-radius: 30px;
+            transition: background-color 0.3s ease;
+          "
+          onmouseover="this.style.backgroundColor='#96281b'" 
+          onmouseout="this.style.backgroundColor='#c0392b'"
+       >
+        Start Similar Project
+       </a>
+         </div>
+  </div>
+
+  <!-- Card 6:-->
+  <div class="card card-right">
+    <div class="card-image">
+      <img src="Sunset Ridge Residence.jpg" alt="Sunset Ridge Residence" />
+    </div>
+    <div class="card-text">
+      <h2>Sunset Ridge Residence</h2>
+      <div class="meta-info">
+        <span><i class="fas fa-location-dot"></i>Australia</span>
+        <span><i class="fas fa-calendar-alt"></i>2022</span>
+        <span><i class="fas fa-user"></i>Private Client</span>
+      </div>
+        <p>
+          Sunset Ridge Residence is a contemporary architectural masterpiece that blends bold design with functional living. This unique structure, characterized by its angular layout and contrasting colours, offers a harmonious balance of openness and privacy. Designed to maximize light and space, the residence is a striking addition to its serene lakeside setting.
+</p><br>
+<p><strong>Key Design Features:</strong></h5>
+          <P><strong>Innovative Layout:</strong> The angular, courtyard-style design creates a private yet open space, perfect for outdoor and indoor living integration.</P>
+          <P><strong>Striking Colour Palette:</strong> The bold combination of cool blue exterior walls and vibrant orange accents adds a modern and playful character.</P>
+            <P><strong>Arched Windows and Doorways:</strong> Classic arches introduce elegance and a sense of continuity, softening the sharp geometry of the structure.</P>
+          <P><strong>Functional Pergolas:</strong> Stylish pergola structures provide shaded areas for outdoor seating and parking, enhancing both form and function.</P>
+            <p><strong>Lakeside Ambiance:</strong> Positioned near the water, the design takes full advantage of its tranquil surroundings, offering stunning views and a peaceful atmosphere.
+            
+            </P>
+            <p><strong>Concept and Inspiration:</strong></h5>
+           <p> Sunset Ridge Residence is inspired by the beauty of natural elements and the fluidity of modern design. It is ideal for those seeking a home that combines bold aesthetics with comfort and functionality. The residence perfectly suits families and individuals who value privacy, innovative spaces, and a connection to nature. </p><br>
+           <a href="contactus.html" 
+           style="
+             display: inline-block;
+             padding: 10px 20px;
+             background-color: #ff5457;
+             color: #fff;
+             text-decoration: none;
+             font-size: 15px;
+             font-weight: 600;
+             text-align: center;
+             border-radius: 30px;
+             transition: background-color 0.3s ease;
+           "
+           onmouseover="this.style.backgroundColor='#96281b'" 
+           onmouseout="this.style.backgroundColor='#c0392b'"
+        >
+         Start Similar Project
+        </a>
+    </div>
+  </div>
+  <div style="background-color: #3a3a3a; padding: 40px 10px; text-align: center; font-family: Arial, sans-serif; width: 100vw; box-sizing: border-box;">
+    <h2 style="color: white; font-weight: 900; font-size: 2.5rem; margin-bottom: 20px;">
+      Ready to Create Your Dream Project?
+    </h2>
+    <p style="color: #b0b8c1; font-weight: 400; font-size: 1.2rem; margin-bottom: 40px; max-width: none; margin-left: 0; margin-right: 0;">
+     Let's collaborate to bring your vision to life with the same level of excellence and innovation showcased in our portfolio.</p>
+    <button style="background-color: #ff5c5c; color: white; border: none; border-radius: 10px; padding: 15px 30px; font-weight: 700; font-size: 1.1rem; cursor: pointer; margin-right: 20px; display: inline-flex; align-items: center;">
+      <span style="margin-right: 10px; font-size: 1.3rem;"></span><a href="contactus.html" style="text-decoration: none;color:white">Start Your Project</a>
+    </button>
+    <button style="background-color: white; color: #121d33; border: 2px solid #121d33; border-radius: 15px; padding: 15px 30px; font-weight: 700; font-size: 1.1rem; cursor: pointer; display: inline-flex; align-items: center;">
+      <span style="margin-right: 10px; font-size: 1.3rem;"></span> <a href="contactus.html" style="text-decoration: none;color: #000;">Explore Services</a>
+    </button>
+  </div>
+  <footer>
+    <!-- About -->
+    <div>
+      <div class="logo">
+        <img src="panduuu.png" alt="Logo" />
+        <div class="logo-text">Rai Construction Solutions</div>
+      </div>
+      
+      <p>Your trusted partner in comprehensive construction consultancy, bringing precision, innovation, and expertise to every project.</p>
+      <p>Jodhpur, Rajasthan, India</p>
+      <p>📞 +91 8003431008</p>
+      <p>✉️ info@raiconstruction.com</p>
+      <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+      
+    <div style="text-align: center; margin-top: 20px;">
+      <a href="https://facebook.com" target="_blank" style="margin: 0 10px; color: #3b5998;">
+        <i class="fab fa-facebook-f fa-2x"></i>
+      </a>
+      <a href="https://twitter.com" target="_blank" style="margin: 0 10px; color: #1da1f2;">
+        <i class="fab fa-twitter fa-2x"></i>
+      </a>
+      <a href="https://linkedin.com" target="_blank" style="margin: 0 10px; color: #0077b5;">
+        <i class="fab fa-linkedin-in fa-2x"></i>
+      </a>
+      <a href="https://instagram.com" target="_blank" style="margin: 0 10px; color: #e1306c;">
+        <i class="fab fa-instagram fa-2x"></i>
+      </a>
+    </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div >
+      <h3>Quick Links</h3>
+      <ul >
+        <p><a href="#" style="color: black;">Home</a></p>
+        <p><a href="#"style="color: black;">About Us</a></p>
+        <p><a href="#"style="color: black;">Our Services</a></p>
+        <p><a href="#"style="color: black;">Our Projects</a></p>
+        <p><a href="#"style="color: black;">Blog</a></p>
+        <p><a href="#"style="color: black;">Contact</a></p>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div>
+      <h3>Stay Connected</h3>
+    <p>Follow us for the latest updates and construction insights.</p>
+    <div style="text-align: center; margin-top: 20px;">
+      <a href="https://facebook.com" target="_blank" style="margin: 0 10px; color: #3b5998;">
+        <i class="fab fa-facebook-f fa-2x"></i>
+      </a>
+      <a href="https://twitter.com" target="_blank" style="margin: 0 10px; color: #1da1f2;">
+        <i class="fab fa-twitter fa-2x"></i>
+      </a>
+      <a href="https://linkedin.com" target="_blank" style="margin: 0 10px; color: #0077b5;">
+        <i class="fab fa-linkedin-in fa-2x"></i>
+      </a>
+      <a href="https://instagram.com" target="_blank" style="margin: 0 10px; color: #e1306c;">
+        <i class="fab fa-instagram fa-2x"></i>
+      </a>
+    </div>
+      <div class="newsletter">
+        <p>Newsletter Signup</p>
+        <input type="email" placeholder="Enter your email">
+        <button>Subscribe</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bottom -->
+  <div class="bottom-bar">
+    © 2025 Rai Construction Solutions. All rights reserved.
+    <br>
+    <a href="#">Privacy Policy</a> | 
+    <a href="#">Terms of Service</a> | 
+    <a href="#">Sitemap</a>
+  </div>
+
+</body>
+</html>

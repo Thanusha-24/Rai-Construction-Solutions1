@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rai Construction Solutions - Contact Us</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="sty.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+<style>
+  body {
+    font-family: 16px;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    padding: 10px 40px;
+    border-bottom: 1px solid #eee;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .logo img {
+    height: 40px;
+  }
+  .logo-text {
+    font-weight: bold;
+    font-size: 18px;
+    color: #ff5457;
+  }
+  nav {
+  margin-left: auto;
+  display: flex;
+  gap: 24px;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: #ff5457;
+  border-bottom-color: #ff5457;
+}
+
+nav a.contact {
+  color: #ff5457;
+  border-bottom-color: #ff5457;
+}
+
+  .btn-quote {
+    margin-left: 24px;
+    background-color: #ff5457;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  main {
+    background-color: #202936;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+  }
+  main h1 {
+    font-size: 48px;
+    margin-bottom: 12px;
+    font-weight: 700;
+  }
+  main h1 span {
+    color: #ff5457;
+  }
+  main p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #bfc5cc;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+    /* Navbar */
+    
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #ff5457;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    /* About Section */
+    .about {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 50px;
+      max-width: 1200px;
+      margin: auto;
+      gap: 40px;
+      flex-direction: row;   /* side by side by default */
+    }
+
+    .about-image {
+      flex: 1;
+    }
+
+    .about-image img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .about-text h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #ff5457;
+    }
+
+    .about-text p {
+      font-size: 18px;
+      color: #555;
+      line-height: 1.6;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    /* Flex Layout */
+    .service-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
+      padding: 20px 0;
+      border-radius: 15px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.07);
+      background: #f9f0f0;
+      margin-bottom: 40px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .service-grid:hover {
+      transform: scale(1.03);
+      box-shadow: 0 16px 50px rgba(0,0,0,0.15);
+    }
+    .service-grid.reverse {
+      flex-direction: row-reverse;
+    }
+    .service-text {
+      flex: 2 1 450px;
+      font-size: clamp(14px, 2vw, 18px);
+      line-height: 1.6;
+      color: #333;
+      padding: 0 20px;
+      box-sizing: border-box;
+    }
+    .service-text h2 {
+      font-weight: 900;
+      margin-bottom: 15px;
+      font-size: clamp(22px, 4vw, 30px);
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+    }
+    .service-text h2.red {
+      color: #ff5457;
+    }
+    .service-text h2.teal {
+      color: #007B7F;
+    }
+    .service-text h2.brown {
+      color: #ff5457;
+    }
+    .service-text p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    .highlight {
+      color: #ff5457;
+      font-weight: bold;
+    }
+    .service-image {
+      flex: 1 1 350px;
+      max-width: 100%;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      transition: transform 0.4s ease;
+    }
+    .service-image img {
+      width: 100%;
+      height: auto;
+      border-radius: 15px;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+    .service-image:hover img {
+      transform: scale(1.05);
+      filter: brightness(1.1);
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+      .service-grid,
+      .service-grid.reverse {
+        flex-direction: column;
+        text-align: center;
+      }
+      .service-text {
+        padding: 0;
+      }
+    }
+
+    /* Service Cards */
+    .services {
+      padding: 60px 50px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .services h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #ff5457;
+    }
+    .services-container {
+  background:#ff5457;
+  padding: 60px 50px;
+  border-radius: 12px;
+  max-width: 1200px;
+  margin: auto;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.services-container h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #fff;
+}
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .card {
+      background: #fff;
+      padding:30px 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease,box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .card i{
+        font-size: 40px;
+        color: hsl(359,100%,68%);
+        margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: #222;
+    }
+
+    .card p {
+      color: #555;
+      font-size: 14px;
+      line-height: 1.5;
+    }* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.founder-message {
+  max-width: 900px;
+  margin: 4rem auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.founder-message h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+  color: #222;
+}
+
+.founder-message p {
+  margin-bottom: 1.2rem;
+  font-size: 1rem;
+  color: #444;
+}
+
+.founder-message strong {
+  color: #ff5457; /* Highlighted text color */
+}
+
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+      .about-image {
+        order: -1;
+      }
+      .card-container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (min-width: 769px) and (max-width: 1024px) {
+      .card-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .map-container iframe {
+      width: 100%;
+      height: 250px;
+      border: 0;
+      display: block;
+      border-radius: 12px;
+    }
+    
+    footer {
+      
+      padding: 40px 80px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+
+    footer h3 {
+      color: #ff5457;
+      margin-bottom: 15px;
+    }
+
+    footer p, footer a, footer li {
+      color: black;
+      text-decoration: none;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer a:hover {
+      color: #ff5457;
+    }
+
+    .newsletter input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .newsletter button {
+      width: 100%;
+      padding: 10px;
+      background: #ff5457;
+      border: none;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .bottom-bar {
+     
+      text-align: center;
+      padding: 15px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    .bottom-bar a {
+      margin: 0 10px;
+      color: #aaa;
+      text-decoration: none;
+    }
+
+    .bottom-bar a:hover {
+      color: #ff5457;
+    }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="panduuu.png" alt="Logo" />
+      <div class="logo-text">Rai Construction Solutions</div>
+    </div>
+    <nav>
+      <a href="thanu.html">Home</a>
+      <a href="abt.html">About Us</a>
+      <a href="#">Our Services</a>
+      <a href="project.html">Our Projects</a>
+      <a href="blog.html">Blog</a>
+      <a href="contactus.html">Contact Us</a>
+    </nav>
+    <button class="btn-quote">Get Quote</button>
+  </header>
+
+<main>
+  <h1>Our <span> Services</span></h1>
+  </main>
+<!-- About Section -->
+<!-- Services Section -->
+<section id="services" class="section services" style="padding: 40px 20px;">
+  <div class="container">
+    <!-- Service 1: BIM 3D Modeling -->
+    <div class="service-grid reverse">
+      <div class="service-text">
+        <h2 class="red"><span class="highlight">BIM 3D Modeling</span></h2>
+        <p>
+          Building Information Modeling (BIM) 3D Modeling is a cutting-edge process that enables the creation of intelligent, data-driven digital representations of buildings and infrastructure. It enhances project visualization, coordination, and efficiency by integrating architectural, structural, and MEP (Mechanical, Electrical, and Plumbing) components into a unified model.
+
+        </p>
+        <br>
+        <p>
+          With BIM 3D modeling, stakeholders can identify design clashes, optimize material usage, and streamline construction workflows, reducing costs and project risks. This technology-driven approach ensures better collaboration, improved accuracy, and a smarter way to build.</p>
+      </div>
+      <div class="service-image">
+        <img src="2c2d110d-e9e6-4c76-ab65-a66c138b506b.jpg" alt="BIM 3D Modeling" />
+      </div>
+    </div>
+    <div style="text-align: center;">
+      <a href="contactus.html" style="
+        background-color: #ff5457;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        padding: 6px 10px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        cursor: pointer;
+        display: inline-block;
+        padding-bottom: 10px;
+      ">
+      Get Started
+      </a>
+
+    <!-- Service 2: Construction Documents -->
+    <div class="service-grid">
+      <div class="service-text">
+        <h2 class="red"><span class="highlight">Construction Documents</span></h2>
+        <p>
+          Construction documents are a comprehensive set of detailed drawings, specifications, and technical information that guide the construction process from start to finish. These documents include architectural, structural, MEP (Mechanical, Electrical, and Plumbing) plans, schedules, and material specifications, ensuring seamless execution and compliance with building codes.
+        </p>
+      <br>
+        <p>
+          They serve as a critical communication tool between architects, engineers, contractors, and clients, minimizing errors, enhancing coordination, and ensuring the project is built as designed. Well-prepared construction documents lead to efficient project execution, cost control, and high-quality results.
+</p>
+      </div>
+      <div class="service-image">
+        <img src="93408d85-d977-4a35-a7ee-54a55bf54713.jpg" alt="Construction Documents" />
+      </div>
+    </div>
+    <div style="text-align: center;">
+      <a href="contactus.html" style="
+        background-color: #ff5457;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        padding: 6px 10px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        cursor: pointer;
+        display: inline-block;
+        padding-bottom: 10px;
+      ">
+      Get Started
+      </a>
+    <!-- Service 3: -->
+    <div class="service-grid reverse">
+      <div class="service-text">
+        <h2 class="red"><span class="highlight">Scan To BIM</span></h2>
+        <p>
+          Scan to BIM is an advanced process that converts 3D laser scan data (Point Cloud) into intelligent Building Information Modeling (BIM) models. It is widely used for renovations, retrofits, and as-built documentation, providing accurate digital representations of existing structures.  </p>
+        <br />
+        <p>
+          By capturing real-world conditions with high precision, Scan to BIM enhances project planning, reduces errors, and improves coordination between architects, engineers, and contractors. This technology-driven approach ensures efficient remodeling, clash detection, and seamless integration of new designs with existing buildings.
+
+</p></div>
+      <div class="service-image">
+        <img src="scan-to-bim-800x400.jpg" alt="3D Laser Scanning" />
+      </div>
+    </div>
+    <div style="text-align: center;">
+      <a href="contactus.html" style="
+        background-color: #ff5457;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        padding: 6px 10px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        cursor: pointer;
+        display: inline-block;
+        padding-bottom: 10px;
+      ">
+      Get Started
+      </a>
+
+    <!-- Service 4: 3D Rendering -->
+    <div class="service-grid">
+      <div class="service-text">
+        <h2 class="teal"><span class="highlight">Renders and Walkthroughs</span></h2>
+        <p>
+          3D Renders and Walkthroughs bring architectural designs to life through realistic visualizations and immersive experiences. 3D renders create high-quality, photorealistic images of spaces before construction begins, helping clients and stakeholders visualize materials, lighting, textures, and finishes.</p>
+        <br />
+        <p>
+          3D walkthroughs provide a dynamic, interactive experience, allowing users to virtually explore a space from different angles and perspectives. These tools enhance project presentations, improve decision-making, and ensure better communication between designers, architects, and clients—making the construction process more efficient and error-free.
+
+        </p>
+      </div>
+      <div class="service-image">
+        <img src="9dc42f87-a6da-4e88-b232-cb42913e27c1.jpg" alt="3D Rendering" />
+      </div>
+    </div>
+    <div style="text-align: center;">
+      <a href="contactus.html" style="
+        background-color: #ff5457;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        padding: 6px 10px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        cursor: pointer;
+        display: inline-block;
+        padding-bottom: 10px;
+      ">
+      Get Started
+      </a>
+
+    <!-- Service : -->
+    <div class="service-grid reverse">
+      <div class="service-text">
+        <h2 class="teal"><span class="highlight">Interior Designing</span></h2>
+        <p>Interior designing is the art and science of enhancing interior spaces to create functional, aesthetically pleasing, and comfortable environments. It involves a thoughtful blend of space planning, colour schemes, furniture selection, lighting, and décor to bring a vision to life.
+        </p>
+        <br />
+        <p>
+          A well-executed interior design not only enhances the visual appeal of a space but also improves its functionality, ensuring optimal use of space while reflecting the client’s personality and style. Whether for residential, commercial, or industrial spaces, interior design transforms ordinary spaces into inspiring and efficient environments.
+
+        </p> </div>
+      <div class="service-image">
+        <img src="7f84e32c-79d1-4487-9741-f87197f6caae.jpg" alt="Interior Design" />
+      </div>
+    </div>
+    <div style="text-align: center;">
+      <a href="contactus.html" style="
+        background-color: #ff5457;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        padding: 6px 10px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        cursor: pointer;
+        display: inline-block;
+        padding-bottom: 10px;
+      ">
+      Get Started
+      </a>
+
+    <!-- Service 6: Quantity Surveying -->
+    <div class="service-grid">
+      <div class="service-text">
+        <h2 class="teal"><span class="highlight">Quantity Take-Off</span></h2>
+        <p>Quantity Take-Off (QTO) is the process of accurately measuring and estimating the materials, labour, and costs required for a construction project. Using detailed construction drawings and BIM models, QTO helps in determining the exact quantities of materials like concrete, steel, flooring, paint, and more.
+        </p>
+          <br />
+        <p>
+          This process ensures precise budgeting, cost control, and resource optimization, helping contractors and developers plan efficiently while minimizing waste. A well-executed QTO improves project profitability, prevents cost overruns, and enhances overall construction management.
+
+        </p>
+      </div>
+      <div class="service-image">
+        <img src="3ddb4b93-1f42-45b3-9317-fe91f8ae09a4.jpg" alt="Quantity Surveying" />
+      </div>
+    </div>
+  </div>
+  <div style="text-align: center;">
+    <a href="contactus.html" style="
+      background-color: #ff5457;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-block;
+      padding-bottom: 10px;
+    ">
+    Get Started
+    </a>
+</section>
+
+<div style="background-color: #3a3a3a; padding: 40px 10px; text-align: center; font-family: Arial, sans-serif; width: 100vw; box-sizing: border-box;">
+  <h2 style="color: white; font-weight: 900; font-size: 2.5rem; margin-bottom: 20px;">
+    Ready to Start Your Project?
+  </h2>
+  <p style="color: #b0b8c1; font-weight: 400; font-size: 1.2rem; margin-bottom: 40px; max-width: none; margin-left: 0; margin-right: 0;">
+   Let's discuss how our expert services can bring your construction vision to life with precisin and innovation.</p>
+  <button style="background-color: #ff5c5c; color: white; border: none; border-radius: 10px; padding: 15px 30px; font-weight: 700; font-size: 1.1rem; cursor: pointer; margin-right: 20px; display: inline-flex; align-items: center;">
+    <span style="margin-right: 10px; font-size: 1.3rem;"></span><a href="contactus.html" style="text-decoration: none;color:white">Get Free Consultation</a>
+  </button>
+  <button style="background-color: white; color: #121d33; border: 2px solid #121d33; border-radius: 15px; padding: 15px 30px; font-weight: 700; font-size: 1.1rem; cursor: pointer; display: inline-flex; align-items: center;">
+    <span style="margin-right: 10px; font-size: 1.3rem;"></span> <a href="project.html" style="text-decoration: none;color: black;">View our Work</a>
+  </button>
+</div>
+<footer>
+  <!-- About -->
+  <div>
+    <div class="logo">
+      <img src="panduuu.png" alt="Logo" />
+      <div class="logo-text">Rai Construction Solutions</div>
+    </div>
+    
+    <p>Your trusted partner in comprehensive construction consultancy, bringing precision, innovation, and expertise to every project.</p>
+    <p>Jodhpur, Rajasthan, India</p>
+    <p>📞 +91 8003431008</p>
+    <p>✉️ info@raiconstruction.com</p>
+    <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+    
+  <div style="text-align: center; margin-top: 20px;">
+    <a href="https://facebook.com" target="_blank" style="margin: 0 10px; color: #3b5998;">
+      <i class="fab fa-facebook-f fa-2x"></i>
+    </a>
+    <a href="https://twitter.com" target="_blank" style="margin: 0 10px; color: #1da1f2;">
+      <i class="fab fa-twitter fa-2x"></i>
+    </a>
+    <a href="https://linkedin.com" target="_blank" style="margin: 0 10px; color: #0077b5;">
+      <i class="fab fa-linkedin-in fa-2x"></i>
+    </a>
+    <a href="https://instagram.com" target="_blank" style="margin: 0 10px; color: #e1306c;">
+      <i class="fab fa-instagram fa-2x"></i>
+    </a>
+  </div>
+  </div>
+
+  <!-- Quick Links -->
+  <div style=>
+    <h3>Quick Links</h3>
+    <ul >
+      <p><a href="#" style="color: black;">Home</a></p>
+      <p><a href="#"style="color: black;">About Us</a></p>
+      <p><a href="#"style="color: black;">Our Services</a></p>
+      <p><a href="#"style="color: black;">Our Projects</a></p>
+      <p><a href="#"style="color: black;">Blog</a></p>
+      <p><a href="#"style="color: black;">Contact</a></p>
+    </ul>
+  </div>
+
+  <!-- Newsletter -->
+  <div>
+    <h3>Stay Connected</h3>
+  <p>Follow us for the latest updates and construction insights.</p>
+  <div style="text-align: center; margin-top: 20px;">
+    <a href="https://facebook.com" target="_blank" style="margin: 0 10px; color: #3b5998;">
+      <i class="fab fa-facebook-f fa-2x"></i>
+    </a>
+    <a href="https://twitter.com" target="_blank" style="margin: 0 10px; color: #1da1f2;">
+      <i class="fab fa-twitter fa-2x"></i>
+    </a>
+    <a href="https://linkedin.com" target="_blank" style="margin: 0 10px; color: #0077b5;">
+      <i class="fab fa-linkedin-in fa-2x"></i>
+    </a>
+    <a href="https://instagram.com" target="_blank" style="margin: 0 10px; color: #e1306c;">
+      <i class="fab fa-instagram fa-2x"></i>
+    </a>
+  </div>
+    <div class="newsletter">
+      <p>Newsletter Signup</p>
+      <input type="email" placeholder="Enter your email">
+      <button>Subscribe</button>
+    </div>
+  </div>
+</footer>
+
+<!-- Bottom -->
+<div class="bottom-bar">
+  © 2025 Rai Construction Solutions. All rights reserved.
+  <br>
+  <a href="#">Privacy Policy</a> | 
+  <a href="#">Terms of Service</a> | 
+  <a href="#">Sitemap</a>
+</div>
+
+</body>
+</html>

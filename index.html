@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Navbar Scroll Background</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body, html {
+    margin: 0; padding: 0; font-family: Arial, sans-serif;
+  }
+  /* Navbar */
+  #navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: transparent;
+  color: white;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  z-index: 1000;
+}
+
+#navbar.scrolled {
+  background-color: white;
+  color: black;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#navbar a {
+  color: inherit;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect for default (transparent background) */
+#navbar a:hover {
+  color: #ddd;
+}
+
+/* Hover effect when scrolled (white background) */
+#navbar.scrolled a:hover {
+  color:#ff5457;
+}
+#navbar .logo {
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+#navbar .logo img {
+  height: 40px; /* adjust as needed */
+  background-color: transparent;
+  display: block;
+}
+
+  .logo {
+    font-weight: bold; font-size: 20px;
+  }
+
+  .map-container iframe {
+      width: 100%;
+      height: 250px;
+      border: 0;
+      display: block;
+      border-radius: 12px;
+    }
+    
+    footer {
+     
+      padding: 40px 80px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+
+    footer h3 {
+      color: #ff5457;
+      margin-bottom: 15px;
+    }
+
+    footer p, footer a, footer li {
+      
+      text-decoration: none;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer a:hover {
+      color: #ff5457;
+    }
+
+    .newsletter input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .newsletter button {
+      width: 100%;
+      padding: 10px;
+      background: #ff5457;
+      border: none;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .bottom-bar {
+      
+      text-align: center;
+      padding: 15px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    .bottom-bar a {
+      margin: 0 10px;
+      color: #aaa;
+      text-decoration: none;
+    }
+
+    .bottom-bar a:hover {
+      color: #ff5457;
+    }
+</style>
+</head>
+<body>
+
+<nav id="navbar">
+  
+    <a href="#" class="brand">
+      <img src="panduuu.png" alt="Rai Construction Solutions Logo">
+      <span class="logo-text" style="color: #ff5457;">Rai Construction Solutions</span>
+    </a>
+  <div>
+    <a href="#">Home</a>
+    <a href="abt.html">About Us</a>
+    <a href="services.html">Services</a>
+    <a href="project.html">Projects</a>
+    <a href="blog.html">Blog</a>
+    <a href="contactus.html">Contact</a>
+    <button style="background:#ff5457; color:#fff; border:none; padding:8px 15px; border-radius:5px;">Get Quote</button>
+  </div>
+</nav>
+
+
+
+<section 
+class="hero" 
+style="background-image: url('1.jpg'); 
+       background-size: cover; 
+       background-position: center; 
+       height: 100vh; 
+       color: white; 
+       transition: transform 5s ease-in-out; 
+       transform: scale(1);" 
+onmouseover="this.style.transform='scale(1.1)'" 
+onmouseout="this.style.transform='scale(1)'"
+>
+<!-- hero content -->
+<div class="hero-content">
+  <h1 style="font-style: italic;">
+    Where Ideas Take Shape – 
+    <span class="highlight">Complete Construction Consultancy</span> 
+    <span class="normal">Under One Roof!</span>
+  </h1>
+</div>
+</section>
+
+
+
+<!-- About Section -->
+<section id="about" class="section about">
+  <style>
+    .about-image img {
+      border: 2px solid transparent;
+      transition: transform 0.3s ease, border 0.3s ease;
+      border-radius: 12px;
+      max-width: 100%;
+      display: block;
+    }
+
+    .about-image img:hover {
+      border: 2px solid #ff5457;
+      transform: scale(1.05); /* Slight zoom */
+    }
+  </style>
+
+  <div class="container about-grid">
+
+    <!-- Left Side Image -->
+    <div class="about-image">
+      <img src="about.webp" alt="About Us" />
+    </div>
+
+    <!-- Right Side Text -->
+    <div class="about-text">
+      <h2>Welcome to <span class="highlight">Rai Construction Solutions</span></h2>
+      <p>
+        At <span class="highlight">Rai Construction Solutions</span>, we bring your construction vision to life with precision, innovation, and expertise. We are your trusted partner in comprehensive construction consultancy, offering a wide range of specialized services tailored to meet every project requirement. Our expertise spans various domains, ensuring seamless execution to the highest standards.
+      </p>
+      <div class="about-services">
+        <p><strong>3D Modeling Services:</strong> Transforming concepts into detailed 3D models for accurate project visualization.</p>
+        <p><strong>Construction Drawings:</strong> Delivering precise and efficient construction blueprints for seamless execution.</p>
+        <p><strong>Quantity Take-Off:</strong> Providing accurate material and cost estimations to optimize your project budget.</p>
+        <p><strong>Scan to BIM (Point Cloud):</strong> Converting point cloud data into intelligent BIM models for renovations or as-built projects.</p>
+        <p><strong>Interior Designing:</strong> Creating functional and aesthetically pleasing interior spaces that reflect your vision.</p>
+        <p><strong>3D Renders & Walkthroughs:</strong> Immersive visuals and virtual walkthroughs to bring your ideas to life before construction begins.</p>
+      </div>
+    </div>
+   <br>
+   <div>
+    <a href="contactus.html" style="
+      background-color: #ff5457;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-block;
+    ">
+      Our Services
+    </a>
+  </div>
+  
+ 
+  </div>
+</section>
+
+
+<!-- Vision Section -->
+<section id="vision" class="section vision" style="padding-top: 20px; margin-top: 0; overflow: hidden;">
+<style>
+  .vision-image img {
+    border: 2px solid transparent;
+    transition: transform 0.3s ease, border 0.3s ease;
+    border-radius: 12px;
+    max-width: 100%;
+    display: block;
+  }
+
+  .vision-image img:hover {
+    transform: scale(1.05);
+    border: 2px solid #ff5457;
+  }
+</style>
+
+<div class="container vision-grid">
+
+  <!-- Left Content -->
+  <div class="vision-text">
+    <h2>Our <span style="color: #ff5457;">Vision</span></h2>
+    <h3 class="vision-subtitle">REVOLUTIONIZING CONSTRUCTION WITH INNOVATION & TECHNOLOGY</h3>
+    <p>
+      At <span class="highlight">Rai Construction Solutions</span>, our vision is to
+      <span class="highlight">revolutionize the construction industry</span> by providing
+      <span class="highlight">innovative, technology-driven solutions</span> that bridge the gap between
+      design and execution.
+    </p>
+    <p>
+      We aim to be a <span class="highlight">one-stop consultancy partner</span>, empowering architects, contractors, and developers with:
+    </p>
+
+    <!-- Services with Icons -->
+    <div class="vision-services">
+      <div class="service-item">
+        <span class="icon">⚙️</span> Precise 3D Modeling
+      </div>
+      <div class="service-item">
+        <span class="icon">📐</span> Accurate Planning
+      </div>
+      <div class="service-item">
+        <span class="icon">🖥️</span> Immersive Visualizations
+      </div>
+      <div class="service-item">
+        <span class="icon">📋</span> Construction Drawings
+      </div>
+      <div class="service-item">
+        <span class="icon">🏗️</span> BIM Modeling
+      </div>
+      <div class="service-item">
+        <span class="icon">🎨</span> Advanced Rendering
+      </div>
+    </div>
+
+    <p>
+      We envision a future where every project is executed
+      <span class="highlight">efficiently, clearly, and innovatively</span> — transforming
+      ideas into reality with precision and excellence.
+    </p>
+    <p>
+      Our commitment is to
+      <span class="highlight">innovation, quality, and client satisfaction</span>. We ensure every project benefits from
+      <span class="highlight">smarter designs, optimized resources, and seamless execution</span>.
+    </p>
+
+  </div>
+
+  <!-- Right Side Image -->
+  <div class="vision-image">
+    <img src="construction consul.webp" alt="Vision - Construction Consultancy" />
+  </div>
+
+</div>
+</section>
+
+
+<!-- Expert Services Section -->
+<section id="services" class="section services" style="padding-top: 20px; margin-top: 0; overflow: hidden;">
+  <div class="container">
+    <h2 style="margin-top: 10px; margin-bottom: 20px; text-align: center;">Our <span class="highlight">Expert</span> services</h2>
+    <p>We offer a comprehensive range of specialized services tailored to meet every project requirement. Our expertise spans various domains, ensuring seamless execution to the highest standards.</p>
+    <br /><br />
+    <div class="services-grid">
+
+      <!-- Service 1 -->
+      <div class="service-card">
+        <div class="service-image">
+          <img src="2c2d110d-e9e6-4c76-ab65-a66c138b506b.jpg" alt="BIM 3D Modeling" />
+        </div>
+        <div class="service-info">
+          <h3>BIM 3D Modeling</h3>
+          <p>Transforming concepts into detailed, accurate 3D models for enhanced project visualization and coordination.</p>
+          <br><a href="services.html" 
+          style="
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff5457;
+            color: #fff;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: background-color 0.3s ease;
+          "
+          onmouseover="this.style.backgroundColor='#96281b'" 
+          onmouseout="this.style.backgroundColor='#c0392b'"
+       >
+        Learn More
+       </a>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card">
+        <div class="service-image">
+          <img src="93408d85-d977-4a35-a7ee-54a55bf54713.jpg" alt="Construction Drawings" />
+        </div>
+        <div class="service-info">
+          <h3>Construction Documents</h3>
+          <p>Delivering precise blueprints and technical drawings to guide construction effectively.</p>
+          <br><br><a href="services.html" 
+          style="
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff5457;
+            color: #fff;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: background-color 0.3s ease;
+          "
+          onmouseover="this.style.backgroundColor='#96281b'" 
+          onmouseout="this.style.backgroundColor='#c0392b'"
+       >
+         Learn More
+       </a>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card">
+        <div class="service-image">
+          <img src="scan-to-bim-800x400.jpg" alt="Scan to BIM" />
+        </div>
+        <div class="service-info">
+          <h3>Scan to BIM (Point Cloud)</h3>
+          <p>Converting laser scan data into intelligent BIM models for renovations and as-built documentation.</p>
+          <br><a href="services.html" 
+          style="
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff5457;
+            color: #fff;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: background-color 0.3s ease;
+          "
+          onmouseover="this.style.backgroundColor='#96281b'" 
+          onmouseout="this.style.backgroundColor='#c0392b'"
+       >
+         Learn More
+       </a>
+        </div>
+      </div>
+
+
+      <!-- Service 4-->
+      <div class="service-card">
+        <div class="service-image">
+          <img src="9dc42f87-a6da-4e88-b232-cb42913e27c1.jpg" alt="3D Renders and Walkthroughs" />
+        </div>
+        <div class="service-info">
+          <h3>3D Renders and Walkthroughs</h3>
+          <p>Immersive visuals and virtual tours to showcase projects before construction begins.</p>
+          <br><a href="services.html" 
+          style="
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff5457;
+            color: #fff;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: background-color 0.3s ease;
+          "
+          onmouseover="this.style.backgroundColor='#96281b'" 
+          onmouseout="this.style.backgroundColor='#c0392b'"
+       >
+         Learn More
+       </a>
+        </div>
+      </div>
+      <!-- Service 5 -->
+      <div class="service-card">
+        <div class="service-image">
+          <img src="7f84e32c-79d1-4487-9741-f87197f6caae.jpg" alt="Interior Designing" />
+        </div>
+        <div class="service-info">
+          <h3>Interior Designing</h3>
+          <p>Crafting functional and visually stunning interior environments tailored to client needs.</p>
+          <br><br><a href="services.html" 
+          style="
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff5457;
+            color: #fff;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: background-color 0.3s ease;
+          "
+          onmouseover="this.style.backgroundColor='#96281b'" 
+          onmouseout="this.style.backgroundColor='#c0392b'"
+       >
+         Learn More
+       </a>
+        </div>
+      </div>
+
+      
+
+
+      <!-- Service 6 -->
+      <div class="service-card">
+        <div class="service-image">
+          <img src="3ddb4b93-1f42-45b3-9317-fe91f8ae09a4.jpg" alt="Quantity Take-Off" />
+        </div>
+        <div class="service-info">
+          <h3>Quantity Take-Off</h3>
+          <p>Accurate material and cost estimation for optimizing budgets and resource allocation.</p>
+          <br><br><a href="services.html" 
+          style="
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff5457;
+            color: #fff;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: background-color 0.3s ease;
+          "
+          onmouseover="this.style.backgroundColor='#96281b'" 
+          onmouseout="this.style.backgroundColor='#c0392b'"
+       >
+        Learn More
+       </a>
+        </div>
+      </div>
+
+    </div>
+   
+  </div>
+</section>
+<!--projects-->
+
+<section id="services" class="section services">
+<div class="container">
+  <h2>SOME OF OUR POPULAR <span class="highlight">DREAM </span> PROJECTS</h2>
+  <p>Explore our portfolio of exceptional construction projects that showcase our expertise in delivering innovative solutions and architectural excellence.</p>
+  <br><br>
+  <div class="services-grid">
+    
+    <!-- Service 1 -->
+    <div class="service-card">
+      <div class="service-image">
+        <img src="Moonstone Villa.jpg" alt="BIM 3D Modeling">
+      </div>
+      <div class="service-content">
+        <div class="service-icon"></div>
+        <h3>Moonstone Villa</h3>
+        <p>A stunning modern architectural masterpiece blending contemporary asthetics with natural textures.</p>
+        <br><a href="project.html" 
+        style="
+          display: inline-block;
+          padding: 10px 20px;
+          background-color: #ff5457;
+          color: #fff;
+          text-decoration: none;
+          font-size: 15px;
+          font-weight: 600;
+          border-radius: 30px;
+          transition: background-color 0.3s ease;
+        "
+        onmouseover="this.style.backgroundColor='#96281b'" 
+        onmouseout="this.style.backgroundColor='#c0392b'"
+     >
+       Read More
+     </a>
+     </div>
+    </div>
+
+    <!-- Service 2 -->
+    <div class="service-card">
+      <div class="service-image">
+        <img src="Tranquil Crest.jpg" alt="Construction Documents">
+      </div>
+      <div class="service-content">
+        <div class="service-icon"></div>
+        <h3>Tranquil crest</h3>
+        <p>A blend of modern sophistication with classical charm,featuring arched windows and ornamental patterns.</p>
+       <br> <a href="project.html" 
+ style="
+   display: inline-block;
+   padding: 10px 20px;
+   background-color: #ff5457;
+   color: #fff;
+   text-decoration: none;
+   font-size: 15px;
+   font-weight: 600;
+   border-radius: 30px;
+   transition: background-color 0.3s ease;
+ "
+ onmouseover="this.style.backgroundColor='#96281b'" 
+ onmouseout="this.style.backgroundColor='#c0392b'"
+>
+Read More
+</a>
+
+      </div>
+    </div>
+    
+    
+    <!-- Service 3 -->
+    <div class="service-card">
+      <div class="service-image">
+        <img src="Lilyfield House.jpg" alt="Scan to BIM">
+      </div>
+      <div class="service-content">
+        <div class="service-icon"></div>
+        <h3>Lilyfield House</h3>
+        <p>A modern townhouse witha clean geometric facade,integrating natural wood and glass elements.</p>
+        <br><a href="project.html" 
+ style="
+   display: inline-block;
+   padding: 10px 20px;
+   background-color: #ff5457;
+   color: #fff;
+   text-decoration: none;
+   font-size: 15px;
+   font-weight: 600;
+   border-radius: 30px;
+   transition: background-color 0.3s ease;
+ "
+ onmouseover="this.style.backgroundColor='#96281b'" 
+ onmouseout="this.style.backgroundColor='#c0392b'"
+>
+Read More
+</a>
+
+      </div>
+    </div>
+    
+  </div>
+  <br><a href="contactus.html" 
+   style="background-color: #ff5457; color: white; border: none; border-radius: 10px; padding: 15px 30px; font-weight: 700; font-size: 1.1rem; cursor: pointer; margin-right: 20px; display: inline-flex; align-items: center; text-decoration: none; transition: background-color 0.3s;"
+   onmouseover="this.style.backgroundColor='#000';" 
+   onmouseout="this.style.backgroundColor='#ff5c5c';">
+  <span style="margin-right: 10px; font-size: 1.3rem;">💬</span> Get Free Consultation
+</a>
+
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="testimonial-section">
+<!-- Heading -->
+<h2>
+  <span class="black">WHAT OUR</span> <span class="orange">HAPPY CLIENTS</span> <span class="black">SAY!!!</span>
+</h2>
+
+<!-- Testimonials Grid -->
+<div class="testimonials-grid">
+  <!-- Testimonial 1 -->
+  <div class="testimonial-box">
+    <div class="testimonial-content">
+      <p>
+        ❝ Rai Construction Solutions turned our dream home into reality! From the initial 3D modeling to the final execution, their team ensured every detail was perfect. The stunning renders helped us visualize everything in advance, making the entire process seamless. Highly professional and creative! ❞
+      </p>
+      <p class="author">- A. Mehta</p>
+    </div>
+  </div>
+
+  <!-- Testimonial 2 -->
+  <div class="testimonial-box">
+    <div class="testimonial-content">
+      <p>
+        ❝ We needed a modern yet functional design for our townhouse project, and Rai Construction Solutions delivered beyond our expectations. Their quantity take-off services ensured we stayed within budget while their 3D walkthroughs helped us make informed decisions. Highly recommended! ❞
+      </p>
+      <p class="author">- V. Sharma</p>
+    </div>
+  </div>
+
+  <!-- Testimonial 3 -->
+  <div class="testimonial-box">
+    <div class="testimonial-content">
+      <p>
+        ❝ The expertise and attention to detail shown by Rai Construction Solutions are unmatched. Their architectural planning, BIM services, and interior design suggestions were exceptional. Tranquil Crest wouldn’t have been the same without their innovative approach! ❞
+      </p>
+      <p class="author">- S. Roy</p>
+    </div>
+  </div>
+
+  <!-- Testimonial 4 -->
+  <div class="testimonial-box">
+    <div class="testimonial-content">
+      <p>
+        ❝ What sets Rai Construction Solutions apart is their ability to blend creativity with technical precision. Their Scan to BIM services saved us a lot of time in renovation, and their consultancy ensured smooth execution. A fantastic experience overall! ❞
+      </p>
+      <p class="author">- R. Kapoor</p>
+    </div>
+  </div>
+</div>
+</section>
+<div style="display: flex; justify-content: space-around; text-align: center; background-color: #f9f9f9; padding: 40px 0; flex-wrap: wrap;">
+
+  <div style="margin: 20px;">
+    <div style="font-size: 2.5rem; font-weight: bold; color: #ff5457;">35+</div>
+    <div style="font-size: 1rem; color: #333;">Projects Delivered</div>
+  </div>
+
+  <div style="margin: 20px;">
+    <div style="font-size: 2.5rem; font-weight: bold; color: #ff5457;">5+</div>
+    <div style="font-size: 1rem; color: #333;">Expert Team Members</div>
+  </div>
+
+  <div style="margin: 20px;">
+    <div style="font-size: 2.5rem; font-weight: bold; color: #ff5457;">4+</div>
+    <div style="font-size: 1rem; color: #333;">Years of Excellence</div>
+  </div>
+
+</div>
+
+<!-- Blog Section -->
+<section class="blog section">
+  <div class="container">
+    <h2>LATEST <span class="highlight">ARTICLES</span> FROM OUR BLOG POST</h2>
+
+    <div class="blog-grid">
+
+      <div class="blog-card">
+        <div class="blog-image-wrapper">
+          <img src="1.webp" alt="Masonry" />
+        </div>
+        <div class="blog-info">
+          <h3>THE IMPACT OF 3D MODELING IN CONSTRUCTION</h3>
+          <p>3D modeling is reshaping the construction industry by improving visualization,collaboration and cost estimation...</p>
+        <a href="#">Read More</a>
+        </div>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-image-wrapper">
+          <img src="2.webp" alt="Excavator" />
+        </div>
+        <div class="blog-info">
+          <h3>THE IMPACT OF SCAN TO BIM</h3>
+          <p>Scan to Bim enhances accuracy and efficiency in construction and renovation...</p>
+          <br><br><br><br> <a href="#">Read More</a>
+        </div>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-image-wrapper">
+          <img src="3.webp" alt="Concrete Mixer" />
+        </div>
+        <div class="blog-info">
+          <h3>LUXURY ON A BUDGET:INTERIOR DESIGN TIPS</h3>
+          <p>Acheive luxury on a budget by investing in statement pieces,upgrading lighting...</p>
+          <br><a href="#">Read More</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer>
+  <!-- About -->
+  <div>
+    <h3>Rai Construction Solut...</h3>
+    <p>Your trusted partner in comprehensive construction consultancy, bringing precision, innovation, and expertise to every project.</p>
+    <p>Jodhpur, Rajasthan, India</p>
+    <p>📞 +91 8003431008</p>
+    <p>✉️ info@raiconstruction.com</p>
+    <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+  </div>
+
+  <!-- Quick Links -->
+  <div>
+    <h3>Quick Links</h3>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Our Services</a></li>
+      <li><a href="#">Our Projects</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+
+
+  <!-- Newsletter -->
+  <div>
+    <h3>Stay Connected</h3>
+    <p>Follow us for the latest updates and construction insights.</p>
+    <div style="text-align: center; margin-top: 20px;">
+      <a href="https://facebook.com" target="_blank" style="margin: 0 10px; color: #3b5998;">
+        <i class="fab fa-facebook-f fa-2x"></i>
+      </a>
+      <a href="https://twitter.com" target="_blank" style="margin: 0 10px; color: #1da1f2;">
+        <i class="fab fa-twitter fa-2x"></i>
+      </a>
+      <a href="https://linkedin.com" target="_blank" style="margin: 0 10px; color: #0077b5;">
+        <i class="fab fa-linkedin-in fa-2x"></i>
+      </a>
+      <a href="https://instagram.com" target="_blank" style="margin: 0 10px; color: #e1306c;">
+        <i class="fab fa-instagram fa-2x"></i>
+      </a>
+    </div>
+    
+    
+    <div class="newsletter">
+      <p>Newsletter Signup</p>
+      <input type="email" placeholder="Enter your email">
+      <button>Subscribe</button>
+    </div>
+  </div>
+</footer>
+
+<!-- Bottom -->
+<div class="bottom-bar">
+  © 2025 Rai Construction Solutions. All rights reserved.
+  <br>
+  <a href="#">Privacy Policy</a> | 
+  <a href="#">Terms of Service</a> | 
+  <a href="#">Sitemap</a>
+</div>
+
+
+
+<script>
+  window.addEventListener('scroll', function() {
+    const navbar = document.getElementById('navbar');
+    const heroHeight = document.querySelector('.hero').offsetHeight;
+    if (window.scrollY > heroHeight) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  });
+</script>
+
+</body>
+</html>
